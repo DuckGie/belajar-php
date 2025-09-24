@@ -1,0 +1,39 @@
+html {
+  height: 100%;
+}
+
+body {
+  flex: 65%;
+  background-image: url('aset2.jpg');
+  background-size: cover;
+  background-position: center;
+  min-height: 100vh;
+}
+
+.login-box {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 450px;
+  padding: 50px;
+  transform: translate(-50%, -50%);
+  background-color: #473c33 rgba(255, 255, 255, 0.13);
+  backdrop-filter: blur(50px);
+  box-sizing: border-box;
+  box-shadow: 0 15px 25px rgba(0, 0, 0, 0.6);
+  border-radius: 10px;
+}
+
+.tampil {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 450px;
+  padding: 50px;
+  transform: translate(-50%, -50%);
+  background-color: #473c33 rgba(255, 255, 255, 0.13);
+  backdrop-filter: blur(50px);
+  box-sizing: border-box;
+  box-shadow: 0 15px 25px rgba(0, 0, 0, 0.6);
+  border-radius: 10px;
+}
